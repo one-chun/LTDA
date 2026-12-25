@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25624865.svg)](https://doi.org/10.5281/zenodo.25624865)
 # LTDA
 This repository contains the LTDA implementation and datasets used for evaluating PPI prediction models.
 ----
